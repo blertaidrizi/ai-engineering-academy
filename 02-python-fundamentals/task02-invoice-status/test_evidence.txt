@@ -1,0 +1,82 @@
+Case: T1
+Input:
+    1. Total = 12000
+    2. Paid = 12000
+    3. Overdue Days = 0
+Output: 
+    Invoice: INV-101
+    Total: 12,000 MKD
+    Paid: 12,000 MKD
+    Days overdue: 0
+    Status: PAID
+    Remaining: 0 MKD
+
+Case: T2
+Input:
+    1. Total = 12000
+    2. Paid = 4000
+    3. Overdue Days = 8
+Output: 
+    Invoice: INV-102
+    Total: 12,000 MKD
+    Paid: 4,000 MKD
+    Days overdue: 8
+    Status: OVERDUE
+    Remaining: 8,000 MKD
+
+Case: T3
+Input:
+    1. Total = 12000
+    2. Paid = 4000
+    3. Overdue Days = 0
+Output: 
+    Invoice: INV-103
+    Total: 12,000 MKD
+    Paid: 4,000 MKD
+    Days overdue: 0
+    Status: PARTIALLY_PAID
+    Remaining: 8,000 MKD
+
+Case: T4
+Input:
+    1. Total = 12000
+    2. Paid = 0
+    3. Overdue Days = 0
+Output: 
+    Invoice: INV-104
+    Total: 12,000 MKD
+    Paid: 0 MKD
+    Days overdue: 0
+    Status: UNPAID
+    Remaining: 12,000 MKD
+
+Case: T5
+Input:
+    1. Total = 12000
+    2. Paid = 14000
+    3. Overdue Days = 3
+Output: 
+    Invoice: INV-105
+    Total: 12,000 MKD
+    Paid: 14,000 MKD
+    Days overdue: 3
+    Status: OVERPAID
+    Remaining: 0 MKD
+
+Case: T6
+Input:
+    1. Total = 0
+    2. Paid = 0
+    3. Overdue Days = 0
+Output: 
+    Invalid Total Amount!
+    Status: INVALID
+
+Case: T7
+Input:
+    1. Total = 12000
+    2. Paid = -100
+    3. Overdue Days = 0
+Output: 
+    Invalid Amount Paid!
+    Status: INVALID
