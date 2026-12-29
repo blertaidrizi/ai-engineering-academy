@@ -14,8 +14,7 @@ This Python program processes invoice records and produces an invoice-level repo
 2. Open a terminal in the directory containing the file.
 3. Run:
 
-   ```
-    bash
+   ```bash
     python invoice_processor.py
    ```
 
@@ -54,8 +53,7 @@ A fully paid or overpaid invoice retains its payment status even if `days_overdu
 
 For each valid invoice:
 
-```
-    python
+```python
     outstanding = max(total - paid, 0)
     overpayment = max(paid - total, 0)
 ```

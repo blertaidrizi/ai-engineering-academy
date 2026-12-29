@@ -5,8 +5,7 @@ Expected Behavior: Match every total in section 11.6
 Pass/Fail Status: PASS
 
 ### Input
-```
-    python 
+```python 
     invoices = [
         {"id": "INV-101", "total": 12000, "paid": 4000, "days_overdue": 8},
         {"id": "INV-102", "total": 8000, "paid": 8000, "days_overdue": 0},
@@ -18,8 +17,7 @@ Pass/Fail Status: PASS
 ```
 
 ### Output
-```
-    bash
+```bash
     Invoice ID: INV-101, Computed Status: OVERDUE, Outstanding Amount: 8,000 MKD
     Invoice ID: INV-102, Computed Status: PAID, Outstanding Amount: 0 MKD
     Invoice ID: INV-103, Computed Status: UNPAID, Outstanding Amount: 9,000 MKD
@@ -43,14 +41,12 @@ Expected: Behavior: Zero totals; no crash
 Pass/Fail Status: PASS
 
 ### Input
-```
-    python 
+``` python 
     invoices = []
 ```
 
 ### Output
-```
-    bash 
+```bash 
     
     COMPLETE PORTFOLIO SUMMARY:
     Valid/Invalid Records: 0/0
@@ -68,8 +64,7 @@ Expected Behavior: INVALID; exclude from totals
 Pass/Fail Status: PASS
 
 ### Input
-```
-    python 
+```python 
     invoices = [
         {"id": "INV-101", "total": 12000, "paid": 4000, "days_overdue": 8},
         {"id": "INV-102", "total": 8000, "paid": 8000, "days_overdue": 0},
@@ -82,8 +77,7 @@ Pass/Fail Status: PASS
 ```
 
 ### Output
-```
-    bash
+```bash
     Invoice ID: INV-101, Computed Status: OVERDUE, Outstanding Amount: 8,000 MKD
     Invoice ID: INV-102, Computed Status: PAID, Outstanding Amount: 0 MKD
     Invoice ID: INV-103, Computed Status: UNPAID, Outstanding Amount: 9,000 MKD
@@ -107,8 +101,7 @@ Expected Behavior: INVALID; exclude from totals
 Pass/Fail Status: PASS
 
 ### Input
-```
-    python 
+```python 
     invoices = [
         {"id": "INV-101", "total": 12000, "paid": 4000, "days_overdue": 8},
         {"id": "INV-102", "total": 8000, "paid": 8000, "days_overdue": 0},
@@ -121,8 +114,7 @@ Pass/Fail Status: PASS
 ```
 
 ### Output
-```
-    bash
+```bash
     Invoice ID: INV-101, Computed Status: OVERDUE, Outstanding Amount: 8,000 MKD
     Invoice ID: INV-102, Computed Status: PAID, Outstanding Amount: 0 MKD
     Invoice ID: INV-103, Computed Status: UNPAID, Outstanding Amount: 9,000 MKD
@@ -146,8 +138,7 @@ Expected Behavior: PAID win by priority
 Pass/Fail Status: PASS
 
 ### Input 
-```
-    python 
+```python 
     invoices = [
         {"id": "INV-101", "total": 12000, "paid": 4000, "days_overdue": 8},
         {"id": "INV-102", "total": 8000, "paid": 8000, "days_overdue": 0},
@@ -160,8 +151,7 @@ Pass/Fail Status: PASS
 ```
 
 ### Output
-```
-    bash
+```bash
     Invoice ID: INV-101, Computed Status: OVERDUE, Outstanding Amount: 8,000 MKD
     Invoice ID: INV-102, Computed Status: PAID, Outstanding Amount: 0 MKD
     Invoice ID: INV-103, Computed Status: UNPAID, Outstanding Amount: 9,000 MKD
@@ -186,8 +176,7 @@ Expected Behavior: OVERDUE; outstanding>0
 Pass/Fail Status: PASS
 
 ### Input
-```
-    python
+```python
     invoices = [
         {"id": "INV-101", "total": 12000, "paid": 4000, "days_overdue": 8},
         {"id": "INV-102", "total": 8000, "paid": 8000, "days_overdue": 0},
@@ -200,8 +189,7 @@ Pass/Fail Status: PASS
 ```
 
 ### Output
-```
-    bash
+```bash
     Invoice ID: INV-101, Computed Status: OVERDUE, Outstanding Amount: 8,000 MKD
     Invoice ID: INV-102, Computed Status: PAID, Outstanding Amount: 0 MKD
     Invoice ID: INV-103, Computed Status: UNPAID, Outstanding Amount: 9,000 MKD
@@ -226,8 +214,7 @@ Expected Behavior: OVERPAID wins by priority
 Pass/Fail Status: PASS
 
 ### Input
-```
-    python 
+```python 
     invoices = [
         {"id": "INV-101", "total": 12000, "paid": 4000, "days_overdue": 8},
         {"id": "INV-102", "total": 8000, "paid": 8000, "days_overdue": 0},
@@ -240,8 +227,7 @@ Pass/Fail Status: PASS
 ```
 
 ### Output
-```
-    bash
+```bash
     Invoice ID: INV-101, Computed Status: OVERDUE, Outstanding Amount: 8,000 MKD
     Invoice ID: INV-102, Computed Status: PAID, Outstanding Amount: 0 MKD
     Invoice ID: INV-103, Computed Status: UNPAID, Outstanding Amount: 9,000 MKD
@@ -266,8 +252,7 @@ Expected Behavior: INVALID; process remaining records
 Pass/Fail Status: PASS
 
 ### Input
-```
-    python 
+```python 
     invoices = [
         {"id": "INV-101", "total": 12000, "paid": 4000, "days_overdue": 8},
         {"id": "INV-102", "total": 8000, "paid": 8000, "days_overdue": 0},
@@ -280,8 +265,7 @@ Pass/Fail Status: PASS
 ```
 
 ### Output
-```
-    bash
+```bash
     Invoice ID: INV-101, Computed Status: OVERDUE, Outstanding Amount: 8,000 MKD
     Invoice ID: INV-102, Computed Status: PAID, Outstanding Amount: 0 MKD
     Invoice ID: INV-103, Computed Status: UNPAID, Outstanding Amount: 9,000 MKD
