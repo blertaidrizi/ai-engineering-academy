@@ -1,0 +1,10 @@
+{
+  "invoice_count": 2,
+  "total_amount_mkd": 20000,
+  "outstanding_mkd": 5000,
+  "status_counts": {
+    "PAID": 1,
+    "OVERDUE": 1,
+    "UNPAID": 0
+  }
+}
