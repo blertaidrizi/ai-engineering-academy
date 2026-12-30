@@ -1,0 +1,3 @@
+TOPIC: CONTEXT MANAGERS IN PYTHON
+A context manager automatically manages resource setup and cleanup.
+The 'with' statement ensures cleanup even if an exception occurs.
